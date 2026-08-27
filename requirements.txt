@@ -1,0 +1,4 @@
+opencv-python
+mediapipe==0.10.14
+tensorflow==2.19.0
+numpy==2.1.3

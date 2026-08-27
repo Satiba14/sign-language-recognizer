@@ -1,0 +1,19 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+frontend/dist/
+
+# Data (large, user-specific — regenerate via collect_data.py)
+data/raw/
+
+# Model files can be large; keep them only where actually needed for deployment.
+# Comment the next two lines out if you want models/ tracked in git.
+
+
+# OS
+.DS_Store
+Thumbs.db
